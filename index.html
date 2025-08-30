@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">Shanthini V</a>
+    <nav class="navbar">
+      <a href="#home" style="--i:1" class="active">Home</a>
+      <a href="#about" style="--i:2" class="active">About</a>
+      <a href="#certificates" style="--i:3" class="active">Certificates</a>
+      <a href="#skills" style="--i:4" class="active">Skills</a>
+      <a href="#projects" style="--i:4" class="active">Projects</a>
+      <a href="#contact" style="--i:5" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <section class="home" id="home">
+    <div class="home-co">
+      <h3>Hello, it's me</h3>
+      <h1>Shanthini</h1>
+      <h3>And I'm a  <span class="text"></span></h3>
+      <p>I'm a passionate Frontend Developer with a strong focus on creating responsive, user-friendly web interfaces.
+        <br>I specialize in HTML, CSS, JavaScript, and modern frameworks like React, ensuring seamless user experiences across devices.
+      </p>
+      <div class="home-sci">
+        <a href="#" style="--i:7"><i class='bx bxl-facebook'></i></a>
+        <a href="#" style="--i:8"><i class='bx bxl-instagram'></i></a>
+        <a href="#" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
+        <a href="#" style="--i:10"><i class='bx bxl-tiktok'></i></a>
+      </div>
+      <a href="#" class="btn-box">More About Me</a>
+    </div>
+    <span class="home-imgHover"></span>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="images/WhatsApp Image 2025-07-25 at 22.08.51_f71595e4.jpg" alt="About Image">
+    </div>
+    <div class="about-text">
+      <h2>About <span>Me</span></h2>
+      <h4>Full Stack Developer</h4>
+      <p>I am a full stack developer with expertise in both front-end and back-end technologies.
+        I build responsive user interfaces using HTML, CSS, and JavaScript frameworks, and develop robust server-side applications using technologies like Node.js, Python, or Java. I also manage databases such as MySQL or MongoDB, ensuring smooth data flow and integration.
+        My ability to work across the entire development stack allows me to create complete, efficient, and scalable web applications.
+        I stay updated with the latest web technologies and best practices to build scalable and secure applications.
+      </p>
+      <a href="#" class="btn-box">More About Me</a>
+    </div>
+  </section>
+
+  <section class="certificates" id="certificates">
+  <div class="container">
+    <h1 class="sub-title">My <span>Certificates</span></h1>
+    <div class="certificates-list">
+      <div class="certificate-item">
+        <img src="images/certificate1.jpg" alt="Certificate 1">
+        <h2>Java Certificate</h2>
+        <p>Successfully completed the course and built a strong foundation in Java programming, preparing me to develop basic Java applications.</p>
+        <a href="certificates/certificate1.pdf" class="read" target="_blank">View Certificate</a>
+      </div>
+      <div class="certificate-item">
+        <img src="images/certificate2.jpg" alt="Certificate 2">
+        <h2>NPTEL Certificate</h2>
+        <p>Successfully completed a certified NPTEL course in   Python fundamentals.</p>
+        <a href="certificates/certificate2.pdf" class="read" target="_blank">View Certificate</a>
+      </div>
+      <div class="certificate-item">
+        <img src="images/certificate3.jpg" alt="Certificate 3">
+        <h2>AWS Web Services Certificate</h2>
+        <p>Completed a certification course in Amazon Web Services (AWS), where I learned the basics of cloud computing, key AWS services like EC2, S3, and IAM,</p>
+        <a href="certificates/certificate3.pdf" class="read" target="_blank">View Certificate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="skills">
+    <h1 class="sub-title">My <span>Skills</span></h1>
+
+    <div class="container1">
+      <h1 class="heading1">Technical Skills</h1>
+      <div class="technical-bars">
+        <div class="bar">
+          <i class='bx bxl-html5' style="color:#c95d2e"></i>
+          <div class="info"><span>HTML</span></div>
+          <div class="progress-line html"><span></span></div>
+        </div>
+        <div class="bar">
+          <i class='bx bxl-css3' style="color:#147bbc"></i>
+          <div class="info"><span>CSS</span></div>
+          <div class="progress-line css"><span></span></div>
+        </div>
+        <div class="bar">
+          <i class='bx bxl-javascript' style="color:#b0bc1e"></i>
+          <div class="info"><span>JavaScript</span></div>
+          <div class="progress-line javascript"><span></span></div>
+        </div>
+        <div class="bar">
+          <i class='bx bxl-python' style="color:#c32ec9"></i>
+          <div class="info"><span>Python</span></div>
+          <div class="progress-line python"><span></span></div>
+        </div>
+        <div class="bar">
+          <i class='bx bxl-react' style="color:#69bcbc"></i>
+          <div class="info"><span>React</span></div>
+          <div class="progress-line react"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ------projects----- -->
+   <section class="projects" id="projects">
+  <h2 class="section-title">My <span>Projects</span></h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <img src="images/project1.jpg" alt="Project 1">
+      <div class="project-info">
+        <h3>Project Title 1</h3>
+        <p>Short description about the project and what technologies were used.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="images/project2.jpg" alt="Project 2">
+      <div class="project-info">
+        <h3>Project Title 2</h3>
+        <p>Brief details about this project and your contribution to it.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+    </div>
+    <!-- Add more projects as needed -->
+     <div class="project-card">
+      <img src="images/project2.jpg" alt="Project 2">
+      <div class="project-info">
+        <h3>Project Title 2</h3>
+        <p>Brief details about this project and your contribution to it.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section id="portfolio">
+    <div class="main-text" id="project">
+      <div class="portfolio-content">
+        <div class="row">
+          <img src="5757453.jpg" alt="">
+          <div class="layer">
+            <h5>UI/UX Design</h5>
+            <p>I am a UI/UX designer and interested in web designing.</p>
+            <a href="#"><i class='bx bx-link-external' style="color:aliceblue;"></i></a>
+          </div>
+        </div>
+        <div class="row">
+          <img src="5467393_1687(1).jpg" alt="">
+          <div class="layer">
+            <h5>UI/UX Design</h5>
+            <p>I am a UI/UX designer and interested in web designing.</p>
+            <a href="#"><i class='bx bx-link-external' style="color:aliceblue;"></i></a>
+          </div>
+        </div>
+        <div class="row">
+          <img src="4174812.jpg" alt="">
+          <div class="layer">
+            <h5>UI/UX Design</h5>
+            <p>I am a UI/UX designer and interested in web designing.</p>
+            <a href="#"><i class='bx bx-link-external' style="color:aliceblue;"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-text">
+      <h2>Contact <span>Me</span></h2>
+      <h4>Let's work together</h4>
+      <p>I am a web developer</p>
+      <div class="contact-list">
+        <li><i class='bx bxs-send'></i> shanthiniv2003@gmail.com</li>
+        <li><i class='bx bxs-phone'></i> 8015366943</li>
+      </div>
+      <div class="contact-icon">
+        <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+        <a href="#"><i class='bx bxl-twitter'></i></a>
+        <a href="#"><i class='bx bxl-instagram'></i></a>
+        <a href="#"><i class='bx bxl-linkedin'></i></a>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <form action="#">
+        <input type="text" placeholder="Enter your name" required>
+        <input type="email" placeholder="Enter your email" required>
+        <input type="text" placeholder="Enter your subject">
+        <textarea cols="40" rows="10" placeholder="Enter your message" required></textarea>
+        <input type="submit" value="Submit" class="send">
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <p>© 2025 <span>Shanthini V</span>. All rights reserved.</p>
+  <div class="footer-icons">
+    <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+    <a href="#"><i class='bx bxl-twitter'></i></a>
+    <a href="#"><i class='bx bxl-instagram'></i></a>
+    <a href="#"><i class='bx bxl-linkedin'></i></a>
+  </div>
+</footer>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
